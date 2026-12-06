@@ -1,0 +1,5 @@
+.finding-editor { padding-top: 10px; border-top: 1px solid var(--line, #d6cab1); }
+.finding-editor-form, .finding-feedback { padding: 12px; background: rgba(23,61,58,.045); border-radius: 4px; min-width: 0; }
+.finding-editor-form textarea { min-width: 0; width: 100%; }
+.finding-diff { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; }
+.finding-feedback p { overflow-wrap: anywhere; }

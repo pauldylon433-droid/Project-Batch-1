@@ -1,0 +1,80 @@
+/* Use the same ink and paper as the arrival desk. Keep the action with the draft. */
+.writing-submit,.self-next,.author-method {display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
+.writing-submit {padding:15px 0 3px}
+.writing-submit p {max-width:none}
+.writing-submit p:first-child,.self-work label {font-weight:650;color:#22473b}
+.writing-submit button,.self-next .btn {flex:none}
+.writing-submit .btn span,.self-next .btn span {margin-inline-start:1em}
+.writing-body .field-label small,.self-work label small {font-weight:450;font-size:13px;margin-left:.3em;color:#50695e}
+.writing-body label[for=src] small {color:#872e42}
+.writing-body .input[lang=en]::placeholder,.self-work [lang=en]::placeholder {font:400 16px/1.7 var(--font-sans)}
+.connection-details {font-size:13px;color:#415f53}
+.connection-details summary,.declare-option summary,.self-sheet summary {cursor:pointer;line-height:1.65}
+.connection-details[open] > summary {margin-bottom:8px}
+.author-method {padding:12px 16px;font-size:14px;background:#e1ebdf;color:#254a3c;flex-wrap:wrap}
+.author-method strong {margin-right:1em}
+.declare-option {border-top:1px solid #c7cebb}
+.declare-option>summary {padding:12px 2px;font-size:15px;font-weight:650;color:#2e5145}
+.declare-option>summary::marker,.connection-details > summary::marker {color:#842c40}
+.declare-fields .fact-options {border-bottom:1px solid #c7cebb}
+.declare-fields .fact-options:has(+.declare-option) {border-bottom:0}
+.declare-fields {gap:8px!important}
+.declare-option>div {margin:4px 0 18px}
+.declare-next {margin-top:8px}
+.app-frame :is(textarea,input,[tabindex="-1"]) {scroll-margin-top:calc(var(--gate-height,64px) + 14px)}
+.writing-body .own-copy-desk textarea.input {height:108px;font-size:16px;line-height:1.6}
+.app-frame .stage-nav .stage-item {transition:none}
+.app-frame .stage-nav .stage-item[aria-current=step] {background:#1d493d;color:#fff9e8;box-shadow:none}
+.app-frame .stage-nav .stage-item[aria-current=step] .stage-no {color:#ffe1a6;border-color:currentColor;background:none}
+.app-frame .self-link {background:none;color:#863046;border:0;padding:5px 0;min-height:38px;cursor:pointer;font:620 14px/1.55 var(--font-sans);text-decoration:underline;text-underline-offset:5px}
+.app-frame .self-link:hover {text-decoration-thickness:2px}
+.self-sheet {background:#fffdf6;border:1px solid #b7c1ae;overflow-wrap:anywhere}
+.self-pair {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.self-source,.self-work {display:flex;min-width:0;flex-direction:column;align-items:stretch;padding:clamp(18px,2.2vw,32px)}
+.self-sheet :is(h2,h3,p) {margin:0}
+.self-source {gap:14px;color:#fdf7e8;background:#1b443b}
+.self-source h2,.self-source h3 {color:#ffde9d;font:640 14px/1.5 var(--font-sans);letter-spacing:.03em}
+.self-source h2::before {content:'';display:inline-block;margin-right:9px;vertical-align:middle;width:19px;height:6px;background:currentColor;transform:skew(-24deg)}
+.self-source p {white-space:pre-wrap;line-height:1.7;color:inherit}
+.self-source > p {font:570 clamp(18px,1.6vw,22px)/1.75 var(--font-sans)}
+.self-source mark {color:inherit;background:none;text-decoration:underline;text-decoration-color:#f7cf7a;text-underline-offset:.23em;text-decoration-thickness:2px}
+.self-source > div {border-top:1px dashed #8ca899;padding-top:14px}
+.self-source div p {margin-top:4px}
+.self-source .self-link {align-self:flex-start;color:#f8e7c3;margin-top:auto}
+.self-source :focus-visible {outline-color:#ffdb95}
+.self-work {gap:10px}
+.self-work h2 {font:680 19px/1.45 var(--font-sans);color:#183f34}
+.self-work label:not(:first-child) {margin-top:5px}
+.self-work textarea {width:100%;padding:12px 14px;border:1px solid #9fac9d;border-radius:4px;resize:vertical;background:#fffefb;color:#193b34;font:400 16px/1.6 var(--font-sans)}
+.self-work textarea[lang=en] {font:400 19px/1.5 Georgia,serif}
+.word-notes {border-left:3px solid #ba8c45;padding:4px 0 4px 14px}
+.word-notes h3,.phrase-notes summary {font-weight:650;font-size:16px}
+.word-notes p,.phrase-notes span,.self-hint {font-size:14px;color:#36554a;line-height:1.65}
+.word-notes b {color:#832a40;margin-right:.65em}
+.word-notes p {margin-top:8px}
+.self-hint {padding:10px 12px;background:#f3ead4;color:#5c4320}
+.phrase-notes>p {margin-block:7px}
+.phrase-notes>div {display:flex;justify-content:space-between;gap:8px;align-items:center;padding:12px 0;border-top:1px dashed #cac6af}
+.phrase-notes b {display:block;color:#163e36;font:500 18px/1.35 Georgia,serif}
+.phrase-notes .self-link {flex:none}
+.self-next {padding:16px clamp(18px,2.2vw,32px);border-top:1px solid #b7c1ae}
+.self-next .btn {min-height:44px}
+.self-work .mail-options {flex-wrap:wrap}
+.self-work .mailbox button,.self-work .mail-history p {white-space:normal}
+.self-work :is(.proof-guide,.mail-hint) {margin-bottom:10px}
+@media (max-width:680px) {
+  .self-pair {grid-template-columns:minmax(0,1fr)}
+  .self-source {gap:8px}
+  .self-source > div {padding-top:8px}
+  .self-source .self-link {min-height:34px}
+  .writing-submit,.self-next {flex-direction:column;align-items:stretch}
+  .self-next {flex-direction:column-reverse;gap:6px}
+  .writing-body .own-copy-desk textarea {min-height:88px}
+  .writing-body .own-copy-desk {gap:12px}
+  .declare-fields .choice-group > button {font-size:14px}
+  .author-method {gap:3px 12px}
+  .author-method .self-link {min-height:30px}
+  .author-method p strong {margin-right:.65em}
+  .app-frame .declare-next .row-between {flex-direction:column-reverse;align-items:stretch}
+  .app-frame .self-next .btn {padding-inline:8px}
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 130" role="img" aria-labelledby="title">
+  <title id="title">梗海关 Context Customs 组合标志</title>
+  <g fill="#f8f0e4" color="#f8f0e4">
+  <g transform="translate(-7.9290 -7.9165) scale(1.16752)">
+  <g fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="butt">
+    <path d="M56 24H38A18 18 0 0 0 20 42V68A18 18 0 0 0 38 86H58A12 12 0 0 0 70 74V69"/>
+    <path d="M56 24H38A18 18 0 0 0 20 42V68A18 18 0 0 0 38 86H58A12 12 0 0 0 70 74V69" transform="rotate(180 64 64)"/>
+  </g></g>
+  <g transform="translate(141.4228 4) scale(0.91)">
+  <g fill="none" stroke="currentColor" stroke-width="8.6" stroke-linecap="butt" stroke-linejoin="round">
+    <g transform="translate(6 4)">
+  <path d="M21 9V85 M4 30H36 M21 31C18 46 12 58 3 69 M22 39C27 43 31 47 34 52
+    M44 14H91 M66 14V43C66 62 57 75 39 85
+    M49.5 64.5C59 74 73 81 92 85"/>
+  <path stroke-width="7.75" d="M47 27.5H85V53.5H47Z"/>
+  <path stroke-width="6.5" d="M47 40.5H85"/></g>
+    <g transform="translate(107 4)">
+  <path d="M9 12Q17 15 25 21 M5 33Q13 36 21 42 M5 81Q16 71 25 54
+    M47 8C44 17 38 25 31 32 M42 19H91"/>
+  <path stroke-width="7.75" d="M89 72H40L47 33H84L81 70C80 79 75 84 67 84H61 M35 52H94"/>
+  <path stroke-width="5" d="M57.5 41.8L65.4 44 M54.5 61.5L62.4 63.7"/></g>
+    <g transform="translate(207 4)">
+  <path d="M22 11Q28 15 33 22 M67 11Q63 17 57 22
+    M14 34H77 M6 52H85 M45 34V47C45 64 32 76 8 85
+    M46 52C54 66 68 77 85 85"/></g>
+  </g>
+  <g transform="translate(5.944 104) scale(1.36)">
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <path transform="translate(0 0)" d="M10 1H4.2A3.2 3.2 0 0 0 1 4.2V12.8A3.2 3.2 0 0 0 4.2 16H10"/>
+    <path transform="translate(14.31 0)" d="M4.2 1H7A3.2 3.2 0 0 1 10.2 4.2V12.8A3.2 3.2 0 0 1 7 16H4.2A3.2 3.2 0 0 1 1 12.8V4.2A3.2 3.2 0 0 1 4.2 1Z"/>
+    <path transform="translate(29.31 0)" d="M1 16V1L10.4 16V1"/>
+    <path transform="translate(44.52 0)" d="M0 1H11M5.5 1V16"/>
+    <path transform="translate(59.33 0)" d="M9.6 1H1V16H9.6M1 8.5H8.5"/>
+    <path transform="translate(72.73 0)" d="M1 1L10 16M10 1L1 16"/>
+    <path transform="translate(87.54 0)" d="M0 1H11M5.5 1V16"/>
+    <path transform="translate(110.14 0)" d="M10 1H4.2A3.2 3.2 0 0 0 1 4.2V12.8A3.2 3.2 0 0 0 4.2 16H10"/>
+    <path transform="translate(124.45 0)" d="M1 1V12.8A3.2 3.2 0 0 0 4.2 16H7A3.2 3.2 0 0 0 10.2 12.8V1"/>
+    <path transform="translate(139.46 0)" d="M9.4 1H4.75A3.75 3.75 0 0 0 4.75 8.5H5.65A3.75 3.75 0 0 1 5.65 16H1"/>
+    <path transform="translate(153.66 0)" d="M0 1H11M5.5 1V16"/>
+    <path transform="translate(168.47 0)" d="M4.2 1H7A3.2 3.2 0 0 1 10.2 4.2V12.8A3.2 3.2 0 0 1 7 16H4.2A3.2 3.2 0 0 1 1 12.8V4.2A3.2 3.2 0 0 1 4.2 1Z"/>
+    <path transform="translate(183.48 0)" d="M1 16V1L6.9 10.4L12.8 1V16"/>
+    <path transform="translate(201.08 0)" d="M9.4 1H4.75A3.75 3.75 0 0 0 4.75 8.5H5.65A3.75 3.75 0 0 1 5.65 16H1"/>
+  </g></g></g>
+  </g>
+</svg>

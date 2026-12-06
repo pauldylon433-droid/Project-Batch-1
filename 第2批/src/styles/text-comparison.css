@@ -1,0 +1,120 @@
+.text-comparison {
+  padding: 20px;
+  margin-bottom: 20px;
+  background:#fcf6e9;
+  border-top:4px solid #294a3c;
+}
+
+.comparison-mast {
+  display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+  padding-bottom:10px; border-bottom:3px double #a99b80; margin-bottom:12px;
+}
+.comparison-mast h2 { margin:0; font-family:'Songti SC',SimSun,serif; font-size:24px; }
+.comparison-mast > span { color:#934332; font-size:12px; letter-spacing:.14em; }
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.comparison-column {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  padding: 12px;
+  border-left: 2px solid var(--paper-edge);
+}
+
+.comparison-column h3,
+.comparison-column > label {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.comparison-text {
+  margin: 0;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.comparison-english {
+  font-family: var(--font-mono);
+}
+
+.comparison-column textarea {
+  resize: vertical;
+}
+
+.comparison-source,
+.comparison-text mark {
+  scroll-margin-top: calc(var(--gate-height, 88px) + 16px);
+}
+
+.comparison-text mark {
+  color: inherit;
+  background: var(--gold-soft);
+  text-decoration: underline 2px var(--gold);
+  text-underline-offset: .14em;
+}
+
+.comparison-source:focus-visible,
+.comparison-text mark:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.comparison-details {
+  border-top: 1px solid var(--paper-edge);
+  padding-top: 7px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.comparison-details summary {
+  cursor: pointer;
+  min-height: 24px;
+}
+
+.comparison-details summary + *,
+.text-comparison > .comparison-details {
+  margin-top: 9px;
+}
+
+.comparison-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 8px 16px;
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--paper-edge);
+  overflow-wrap: anywhere;
+}
+
+.comparison-notes dt {
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.comparison-notes dd {
+  margin: 0;
+  font-size: 13px;
+}
+
+.comparison-notes ul,
+.comparison-details ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+@media (max-width: 680px) {
+  .comparison-grid { grid-template-columns: minmax(0, 1fr); }
+  .text-comparison { padding: 12px; }
+}

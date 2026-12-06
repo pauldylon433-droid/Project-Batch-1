@@ -1,0 +1,73 @@
+.check-icon {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  vertical-align: -.125em;
+}
+
+.check-control,
+.check-box {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+.check-control { position: relative; }
+.check-control > input[type="checkbox"] {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.check-box {
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  font-size: 15px;
+}
+
+.check-box > .check-icon { visibility: hidden; }
+.check-box[data-checked="true"],
+.check-control > input:checked + .check-box {
+  border-color: var(--check-box-accent, var(--ink));
+  background: var(--check-box-accent, var(--ink));
+  color: var(--check-box-mark, var(--paper));
+}
+
+.check-box[data-checked="true"] > .check-icon,
+.check-control > input:checked + .check-box > .check-icon { visibility: visible; }
+.check-control > input:focus-visible + .check-box {
+  outline: 2px solid var(--check-box-focus, var(--stamp));
+  outline-offset: 3px;
+}
+.check-control > input:disabled { cursor: not-allowed; }
+.check-control > input:disabled + .check-box { opacity: .48; }
+
+.cover-skip {
+  --check-box-accent: #d2b679;
+  --check-box-mark: var(--ink);
+  --check-box-focus: #d2b679;
+}
+
+.intent-hit .check-box[data-checked="true"] {
+  background: rgba(255, 255, 255, .18);
+  border-color: currentColor;
+  color: inherit;
+}
+
+.choice > .check-icon { margin-inline-end: .35em; }
+.chip > .check-icon { margin-inline-end: .3em; }
+.source-acceptance { gap: 6px; min-height: 34px; font-size: 12px; cursor: pointer; }
+
+@media (forced-colors: active) {
+  .check-control > input[type="checkbox"] { opacity: 1; }
+  .check-control > .check-box { visibility: hidden; }
+  .check-box[data-checked="true"] { border-color: Highlight; color: Highlight; }
+}
