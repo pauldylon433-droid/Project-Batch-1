@@ -1,0 +1,29 @@
+{
+  "name": "meng-hai-guan",
+  "version": "5.0.0",
+  "private": true,
+  "description": "梗海关 Context Customs — 知乎黑客松 S3 · AI × 出海",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.mjs",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "npm run build && node server/index.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/verify-isolation.mjs && node scripts/verify-upstream.mjs && node scripts/verify-v3.mjs && node scripts/verify-v31.mjs && node scripts/verify-trade.mjs && node scripts/verify-mail.mjs",
+    "prebuild": "node scripts/brand-fallback.mjs",
+    "predev:web": "node scripts/brand-fallback.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.14"
+  }
+}

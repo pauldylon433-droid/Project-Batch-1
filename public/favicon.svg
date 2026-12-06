@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">梗海关标志</title>
+  <g fill="#802c36" color="#802c36">
+  <g fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="butt">
+    <path d="M56 24H38A18 18 0 0 0 20 42V68A18 18 0 0 0 38 86H58A12 12 0 0 0 70 74V69"/>
+    <path d="M56 24H38A18 18 0 0 0 20 42V68A18 18 0 0 0 38 86H58A12 12 0 0 0 70 74V69" transform="rotate(180 64 64)"/>
+  </g>
+  </g>
+</svg>

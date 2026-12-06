@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+*.zip
+*.key
+*.pem
+*.pfx
+*.mp4
+*.pdf
+public/images/liu-kanshan.png
+public/images/kanshan/
+public/poster.jpg
+.DS_Store
